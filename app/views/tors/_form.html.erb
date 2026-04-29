@@ -1,0 +1,22 @@
+<%= form_with(model: tor) do |form| %>
+  <% if tor.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(tor.errors.count, "error") %> prohibited this tor from being saved:</h2>
+
+      <ul>
+        <% tor.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :title, style: "display: block" %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

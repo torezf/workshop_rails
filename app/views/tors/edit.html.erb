@@ -1,0 +1,12 @@
+<% content_for :title, "Editing tor" %>
+
+<h1>Editing tor</h1>
+
+<%= render "form", tor: @tor %>
+
+<br>
+
+<div>
+  <%= link_to "Show this tor", @tor %> |
+  <%= link_to "Back to tors", tors_path %>
+</div>

@@ -1,0 +1,17 @@
+<h1>Torty</h1>
+
+<div> <%= link_to "Login", login_path %></div>
+
+<%= form_with model: @todolist, local: true do |f| %>
+  <%= f.text_field :title, placeholder: "เพิ่ม todo..." %>
+  <%= f.submit "Add" %>
+<% end %>
+
+<ul>
+  <% @todolists.each do |todo| %>
+    <li>
+      <%= todo.title %>
+<%= button_to "ลบ", todolist_path(todo), method: :delete %>
+    </li>
+  <% end %>
+</ul>

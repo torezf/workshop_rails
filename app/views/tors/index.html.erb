@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Tors" %>
+
+<h1>Tors</h1>
+
+<div id="tors">
+  <% @tors.each do |tor| %>
+    <%= render tor %>
+    <p>
+      <%= link_to "Show this tor", tor %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New tor", new_tor_path %>

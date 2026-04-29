@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @tor %>
+
+<div>
+  <%= link_to "Edit this tor", edit_tor_path(@tor) %> |
+  <%= link_to "Back to tors", tors_path %>
+
+  <%= button_to "Destroy this tor", @tor, method: :delete %>
+</div>

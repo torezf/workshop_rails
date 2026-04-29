@@ -1,0 +1,2 @@
+class Tor < ApplicationRecord
+end
