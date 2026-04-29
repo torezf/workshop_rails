@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title><%= content_for(:title) || "Workshop1" %></title>
+    <title><%= content_for(:title) || "Keycloak Omniauth" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -23,6 +23,15 @@
   </head>
 
   <body>
+  
+    <% if flash.any? %>
+      <div class="flash">
+        <% flash.each do |type, msg| %>
+          <p class="flash-<%= type %>"><%= msg %></p>
+        <% end %>
+      </div>
+    <% end %>
+
     <%= yield %>
   </body>
 </html>
